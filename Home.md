@@ -7,3 +7,35 @@ Essas validações são direcionadas a pontos passíveis de automação, ou seja
 Um dos pontos-chave dessa ferramenta é a flexibilidade oferecida ao usuário para implementar regras personalizadas. Dessa forma, não há limitação a regras genéricas de linguagem, possibilitando a verificação de situações específicas, seja relacionada ao produto em si ou a requisitos definidos internamente pela equipe de desenvolvimento.
 
 Em resumo, a ferramenta permite automatizar a identificação de regras recorrentes em merge requests, evitando a necessidade de cobrança manual em pontos específicos. Por exemplo, se uma regra específica sempre surge nos merge requests, pode-se automatizar a inclusão de um comentário no próximo merge que apresentar esse detalhe. A ideia central da ferramenta é proporcionar esse tipo de automação, visando otimizar o processo de revisão de código.
+
+# Requisitos
+
+### GIT
+
+- Sistema de controle de versão
+- Plataforma de hospedagem de código
+  - GitLab
+  - GitHub
+    - Implementação pendente
+
+### Python (>= 3.9)
+
+- Linguagem usada no desenvolvimento da ferramenta
+  - Vale ressaltar que as extensões podem ser desenvolvidas em outras linguagens.
+
+### Parâmetros
+
+- GIT_TYPE
+  - Plataforma de hospedagem de código
+    - GIT_LAB ou GIT_HUB
+      - Atualmente, o GitHub não possui implementação.
+- GIT_URL
+  - Host do serviço de hospedagem de código
+- GIT_USER
+  - Usuário com permissão no projeto
+- GIT_TOKEN
+  - Token de acesso referente ao usuário
+- GIT_PROJECT
+  - ID do projeto
+- GIT_MERGE_REQUEST_ID
+  - ID do merge request
