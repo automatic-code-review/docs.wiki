@@ -39,3 +39,10 @@ Em resumo, a ferramenta permite automatizar a identificação de regras recorren
   - ID do projeto
 - GIT_MERGE_REQUEST_ID
   - ID do merge request
+
+# Author
+
+O projeto foi criado por Kielson Zinn da Silva e atualmente é mantido por ele.
+
+No entanto, temos o objetivo de transformar o projeto em um projeto de código aberto, permitindo que a comunidade contribua para sua manutenção e evolução.<br>
+Acreditamos que ao abrir o projeto para a participação da comunidade, poderemos aproveitar a diversidade de talentos e perspectivas, garantindo um progresso contínuo e tornando-o mais robusto e versátil. Encorajamos os membros da comunidade a se envolverem, colaborarem e compartilharem suas ideias para o aprimoramento deste projeto. Juntos, podemos construir algo incrível!
