@@ -8,6 +8,15 @@ Um dos pontos-chave dessa ferramenta é a flexibilidade oferecida ao usuário pa
 
 Em resumo, a ferramenta permite automatizar a identificação de regras recorrentes em merge requests, evitando a necessidade de cobrança manual em pontos específicos. Por exemplo, se uma regra específica sempre surge nos merge requests, pode-se automatizar a inclusão de um comentário no próximo merge que apresentar esse detalhe. A ideia central da ferramenta é proporcionar esse tipo de automação, visando otimizar o processo de revisão de código.
 
+# Mais uma ferramenta?
+
+Uma pergunta que precisamos responder é a seguinte
+```
+Por que "reinventar a roda" quando se tem tantas ferramentas disponíveis, como Sonar, Veracode, Cppcheck, Uncrustify, etc...?
+``` 
+
+A ferramenta nada mais é do que um agrupador de validações. O objetivo é permitir que você possa utilizar várias ferramentas de seu interesse em um único processo de revisão, além de possibilitar a criação de regras específicas de forma simples. Por exemplo, se você deseja usar o Sonar, que é uma ferramenta robusta, perfeito, vamos utilizá-la. Se quiser usar o Cppcheck, também está tudo bem, vamos unir essas duas ferramentas em um único fluxo. E se em algum momento, caso você não encontre uma ferramenta que atenda a uma determinada necessidade, ou se configurá-la e implementá-la for complexo, você terá a liberdade de criar essa validação da maneira que considerar mais adequada.
+
 # Requisitos
 
 ### GIT
