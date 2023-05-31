@@ -47,6 +47,43 @@ O projeto foi criado por Kielson Zinn da Silva e atualmente é mantido por ele.
 No entanto, temos o objetivo de transformar o projeto em um projeto de código aberto, permitindo que a comunidade contribua para sua manutenção e evolução.<br>
 Acreditamos que ao abrir o projeto para a participação da comunidade, poderemos aproveitar a diversidade de talentos e perspectivas, garantindo um progresso contínuo e tornando-o mais robusto e versátil. Encorajamos os membros da comunidade a se envolverem, colaborarem e compartilharem suas ideias para o aprimoramento deste projeto. Juntos, podemos construir algo incrível!
 
+# Funcionamento
+
+Em resumo, a ferramenta funciona da seguinte maneira: ela busca os dados do merge request, clona o projeto tanto na branch source quanto na branch target, remove os arquivos que não estão listados nas alterações e, em seguida, itera sobre a lista de extensões. Para cada extensão, a ferramenta executa uma série de etapas, e em seguida, busca os comentários existentes no merge request, adiciona novos comentários e resolve os comentários que não estão mais presentes na validação. Quando o código é alterado resolvendo o detalhe que gerou um comentário, ele é resolvido automaticamente, sem a interação do usuário.
+
+Vamos agora entender em detalhes cada etapa:
+
+## Setup
+
+Essa etapa é responsável por configurar o ambiente de trabalho.
+
+- Buscar dados do merge request: A ferramenta chama a API da plataforma de versionamento de código para obter os dados relevantes do merge request, como URLs para clonagem dos projetos, branches source e target, título, lista de arquivos alterados, entre outros.
+- Clonar projeto: Os projetos referentes às branches source e target são clonados, criando cópias locais para análise.
+- Remover arquivos não relacionados ao merge: Iterando sobre os arquivos e pastas de cada repositório clonado, são removidos todos os arquivos que não estão listados nas alterações. Dessa forma, apenas os arquivos que sofreram alterações no merge request permanecem nas pastas.
+
+## Review
+
+Nesta etapa, a ferramenta itera sobre a lista de extensões e executa uma série de passos para cada extensão.
+
+- Carregar as configurações da extensão: A ferramenta carrega as configurações da extensão a partir de um arquivo `config.json`.
+- Gerar nova configuração: É gerado um novo arquivo `config.json`, combinando as configurações previamente definidas com as configurações em tempo de execução, como o caminho dos projetos source e target, o caminho onde o arquivo `output.json` será gerado e os dados do merge request.
+- Executar a extensão: A extensão é executada conforme o seu desenvolvimento específico, gerando um arquivo `output.json` com uma lista de comentários.
+- Carregar o arquivo `output.json`: O arquivo `output.json` é carregado e os comentários são adicionados a uma lista de comentários.
+
+## Publish
+
+Nesta etapa, os comentários obtidos na etapa de revisão são publicados no merge request.
+
+- Buscar comentários existentes: Os comentários já existentes são buscados, filtrando pelo usuário especificado como parâmetro. Esse usuário deve ser exclusivo para os comentários das ferramentas. Outros comentários são identificados como comentários a serem resolvidos.
+- Verificar comentários já existentes: É verificado quais comentários já estão presentes no merge request e não precisam ser adicionados novamente. Mesmo que um comentário já esteja resolvido, ele é considerado como existente.
+- Verificar comentários a serem resolvidos: São verificados quais comentários estão presentes no merge request, mas não foram retornados na etapa de revisão. Esses comentários foram corrigidos e não são mais relevantes. Portanto, devem ser resolvidos.
+- Adicionar novos comentários: São adicionados os novos comentários obtidos na etapa de revisão.
+
+## Retorno
+
+Por fim, caso haja pelo menos um comentário não resolvido relacionado a ferramentas, a execução é considerada como falha. Isso permite que a pipeline do merge request seja tratada como falha, interrompendo a execução dos demais passos da pipeline, conforme desejado.
+
+
 # Extensões Oficiais
 
 ## acr-regex
