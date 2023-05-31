@@ -53,7 +53,7 @@ Em resumo, a ferramenta funciona da seguinte maneira: ela busca os dados do merg
 
 Vamos agora entender em detalhes cada etapa:
 
-## Setup
+### Setup
 
 Essa etapa é responsável por configurar o ambiente de trabalho.
 
@@ -61,7 +61,7 @@ Essa etapa é responsável por configurar o ambiente de trabalho.
 - Clonar projeto: Os projetos referentes às branches source e target são clonados, criando cópias locais para análise.
 - Remover arquivos não relacionados ao merge: Iterando sobre os arquivos e pastas de cada repositório clonado, são removidos todos os arquivos que não estão listados nas alterações. Dessa forma, apenas os arquivos que sofreram alterações no merge request permanecem nas pastas.
 
-## Review
+### Review
 
 Nesta etapa, a ferramenta itera sobre a lista de extensões e executa uma série de passos para cada extensão.
 
@@ -70,7 +70,7 @@ Nesta etapa, a ferramenta itera sobre a lista de extensões e executa uma série
 - Executar a extensão: A extensão é executada conforme o seu desenvolvimento específico, gerando um arquivo `output.json` com uma lista de comentários.
 - Carregar o arquivo `output.json`: O arquivo `output.json` é carregado e os comentários são adicionados a uma lista de comentários.
 
-## Publish
+### Publish
 
 Nesta etapa, os comentários obtidos na etapa de revisão são publicados no merge request.
 
@@ -79,72 +79,151 @@ Nesta etapa, os comentários obtidos na etapa de revisão são publicados no mer
 - Verificar comentários a serem resolvidos: São verificados quais comentários estão presentes no merge request, mas não foram retornados na etapa de revisão. Esses comentários foram corrigidos e não são mais relevantes. Portanto, devem ser resolvidos.
 - Adicionar novos comentários: São adicionados os novos comentários obtidos na etapa de revisão.
 
-## Retorno
+### Retorno
 
 Por fim, caso haja pelo menos um comentário não resolvido relacionado a ferramentas, a execução é considerada como falha. Isso permite que a pipeline do merge request seja tratada como falha, interrompendo a execução dos demais passos da pipeline, conforme desejado.
 
-
 # Extensões Oficiais
 
-## acr-regex
+### acr-regex
 
 A extensão acr-regex realiza a verificação de expressões regulares configuráveis em cada arquivo e no título do merge.
 
 **Exemplo:**<br>
 Suponha que, em arquivos .cpp e .h, seja necessário encontrar todos os comentários "//TODO" sem uma descrição subsequente. Nesses casos, um comentário será adicionado ao merge com a mensagem "Explicar do que se trata o TODO". Além disso, para garantir um padrão consistente, todo merge deve conter o número da atividade no formato #TIPO-XXX no título. Se um merge for aberto sem esse número, um comentário será adicionado automaticamente ao merge.
 
-## acr-logs-qt
+### acr-logs-qt
 
 A extensão acr-logs-qt verifica se os logs em cada arquivo estão em conformidade com o padrão configurável. Essa verificação é específica para logs que utilizam o framework Qt.
 
 **Exemplo:**<br>
 Suponha que exista um padrão definido no projeto em que todos os logs devem conter o nome da classe entre colchetes no início da linha do log, como por exemplo: "qInfo() << "[MyClass] Processando...";". Caso algum log não esteja nesse padrão, um comentário será adicionado ao merge, informando sobre o log que está fora do padrão estabelecido.
 
-## acr-branch
+### acr-branch
 
 A extensão acr-branch verifica se as branches source e target são equivalentes.
 
 **Exemplo:**<br>
 Suponha que seja um requisito que a branch source e a branch target tenham o mesmo nome, especialmente ao trabalhar com forks por usuários, em que o merge request é direcionado ao fork principal. Caso as branches não tenham o mesmo nome, será gerado um comentário indicando a necessidade de ajustar a branch target para que sejam equivalentes.
 
-## acr-sonar
+### acr-sonar
 
 A extensão acr-sonar realiza a verificação de problemas de código nos arquivos, utilizando a ferramenta SonarQube.
 
 **Exemplo:**<br>
 A análise do código pode variar dependendo da linguagem e das configurações definidas no servidor SonarQube. Por exemplo, se o SonarQube identificar que um método está muito complexo, um comentário será adicionado ao merge, destacando essa questão específica apontada pela análise.
 
-## acr-ia (implementação pendente)
+### acr-ia (implementação pendente)
 
 A extensão acr-ia utiliza técnicas de inteligência artificial, mais especificamente processamento de texto, para identificar trechos de código que precisam de ajustes.
 
 **Exemplo:**<br>
 Supnha que em C++, sempre que um ponteiro é criado em um método e removido no próprio método, não é necessário usar um ponteiro. Através do treinamento com exemplos de códigos corretos e incorretos, o algoritmo identificará se um novo código segue esse padrão e não deve fazer uso de ponteiros. Caso seja identificada a necessidade de ajuste, um comentário será adicionado ao merge, indicando a melhor prática a ser seguida.
 
-## acr-filename (implementação pendente)
+### acr-filename (implementação pendente)
 
 A extensão `acr-filename` realiza a verificação do padrão de nomenclatura dos arquivos, utilizando expressões regulares.
 
 **Exemplo:**<br>
 Suponha que seja necessário que todas as classes .cpp criadas dentro dos diretórios de teste tenham obrigatoriamente o sufixo "test" no final do nome do arquivo, como por exemplo "myclasstest.cpp". Se um arquivo for entregue sem esse sufixo, um comentário será adicionado ao merge, alertando sobre a violação do padrão de nomenclatura.
 
-## acr-uncrustify (implementação pendente)
+### acr-uncrustify (implementação pendente)
 
 A extensão `acr-uncrustify` verifica se a formatação do código em cada arquivo está correta, utilizando a ferramenta Uncrustify.
 
 **Exemplo:**<br>
 Com base em um arquivo de configuração específico para formatação, caso um arquivo seja alterado após a execução da formatação, será adicionado um comentário ao merge, indicando que a formatação esta incorreta.
 
-## acr-cpp-include (implementação pendente)
+### acr-cpp-include (implementação pendente)
 
 A extensão `acr-cpp-include` verifica se os includes em cada arquivo são necessários, exclusivamente para a linguagem C++.
 
 **Exemplo:**<br>
 Suponha que em uma classe tenha sido adicionado o include <memory>, porém esse include não é utilizado na classe. Nesse caso, o include é considerado desnecessário. Será adicionado um comentário ao merge, informando sobre o include que pode ser removido por não ser utilizado no código.
 
-## acr-trello (implementação pendente)
+### acr-trello (implementação pendente)
 
 A extensão `acr-trello` verifica se determinadas condições no merge request são atendidas, utilizando o board da ferramenta Trello.
 
 **Exemplo:**<br>
 Vamos imaginar que exista um board com uma lista chamada "IN HOMOLOGATION" e todas as branches em homologação estejam associadas a essa lista. Nesse cenário, quando uma alteração é entregue em uma branch em homologação, é obrigatório que o título do merge contenha o texto "[HOMOLOGACAO]". Caso um merge seja aberto em uma branch em homologação sem o texto "[HOMOLOGACAO]" no título, será adicionado um comentário ao merge, alertando sobre a necessidade de incluir essa informação obrigatória.
+
+# Executando a revisao automatica
+
+- WIP
+
+# Configurando uma exten
+
+- WIP
+
+# Criando um extensão
+
+- WIP
+
+### Extensão python
+
+- WIP
+
+#### Template python
+
+- WIP
+
+### Extensão executavel
+
+- WIP
+
+### Extensão sheel script
+
+- WIP
+
+### Extensão em outra linguagem
+
+- WIP
+
+# Executando com docker
+
+- WIP
+
+### Adicionado CI/CD
+
+- WIP
+
+# Licenca
+
+- WIP
+
+# Contribuia
+
+- WIP
+
+### Monetariamente
+
+- WIP
+
+### Sugestoes
+
+- WIP
+
+### Criando extensões
+
+- WIP
+
+### Melhorando a ferramenta de revisao
+
+- WIP
+
+# Futuras implementacoes
+
+- WIP
+
+### Issues
+
+- WIP
+
+# Guide start
+
+### Docker
+
+### Configurando extensoes
+
+### CI/CD
