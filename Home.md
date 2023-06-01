@@ -165,7 +165,7 @@ Vamos imaginar que exista um board com uma lista chamada "IN HOMOLOGATION" e tod
 
 - WIP
 
-# Criando um extensão
+# Criando uma extensão
 
 - WIP
 
