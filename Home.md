@@ -26,12 +26,27 @@ O tempo que será gasto para automatizar, não poupará um tempo no futuro? Ou a
 
 # Mais uma ferramenta?
 
-Uma pergunta que precisamos responder é a seguinte
+Uma possível pergunta que pode surgir, que já quero responder, é a seguinte
 ```
-Por que "reinventar a roda" quando se tem tantas ferramentas disponíveis, como Sonar, Veracode, Cppcheck, Uncrustify, etc...?
-``` 
+Por que "reinventar a roda" quando se tem tantas ferramentas disponíveis, como Sonar, Veracode, Cppcheck, Uncrustify, CodeFactor, entre outras?
+```
+Entenda que a ferramenta nada mais é do que um agrupador de validações. O objetivo é permitir que você possa utilizar várias ferramentas de seu interesse em um único processo de revisão, além de possibilitar a criação de regras específicas de forma simples. Por exemplo, se você deseja usar o Sonar, que é uma ferramenta robusta, sem problemas, vamos utilizá-la, quer usar o Cppcheck, vamos usar também, vamos unir essas duas ferramentas em um único fluxo. E se em algum momento, você não encontrar uma ferramenta que atenda a uma determinada necessidade, ou se configurá-la e implementá-la for complexa, ou ainda se estiver disponível somente na versão paga, como é o caso de muitas ferramentas, você terá a liberdade de criar essa validação da maneira que considerar mais adequada.
 
-A ferramenta nada mais é do que um agrupador de validações. O objetivo é permitir que você possa utilizar várias ferramentas de seu interesse em um único processo de revisão, além de possibilitar a criação de regras específicas de forma simples. Por exemplo, se você deseja usar o Sonar, que é uma ferramenta robusta, perfeito, vamos utilizá-la. Se quiser usar o Cppcheck, também está tudo bem, vamos unir essas duas ferramentas em um único fluxo. E se em algum momento, caso você não encontre uma ferramenta que atenda a uma determinada necessidade, ou se configurá-la e implementá-la for complexo, você terá a liberdade de criar essa validação da maneira que considerar mais adequada.
+Se a comunidade contribuir para criar extensões para code-review automático, com o tempo teremos uma ferramenta que irá atender muitos cenários, além de acessível, o principal ponto, simples de implementar
+
+Como principais pontos da ferramenta gostaria de citar
+- Gratuita
+- Fácil de entender
+- Fácil de configurar
+- Fácil de modificar
+- Sem limitação de linguagem
+
+Deixo uma pergunta no ar... 
+```
+Como podemos usar inteligência artificial para automatizar e melhorar o processo de code review?
+```
+
+**Lhe convido a ler mais sobre a ferramenta, e entender a proposta, talvez esses minutos de leitura lhe poupem horas no futuro**
 
 # Requisitos
 
