@@ -1,3 +1,11 @@
+# Resumo
+
+WIP
+
+# Guide start
+
+WIP
+
 # Sobre
 
 A ferramenta Automatic Code Review tem como objetivo realizar a revisão automática de merge requests. Ao abrir um merge, um conjunto de validações é executado, automatizando assim o processo de code review.
