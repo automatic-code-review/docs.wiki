@@ -112,7 +112,7 @@ Gosto do desafio de automatizar as coisas, o que sempre falo e, se você preciso
 
 Em resumo, a ferramenta funciona da seguinte maneira: ela busca os dados do merge request, clona o projeto tanto na branch source quanto na branch target, remove os arquivos que não estão listados nas alterações e, em seguida, itera sobre a lista de extensões. Para cada extensão, a ferramenta executa uma série de etapas, e em seguida, busca os comentários existentes no merge request, adiciona novos comentários e resolve os comentários que não estão mais presentes na validação. Quando o código é alterado resolvendo o detalhe que gerou um comentário, ele é resolvido automaticamente, sem a interação do usuário.
 
-Vamos agora entender em detalhes cada etapa:
+Vamos entender em detalhes cada etapa:
 
 ### Setup
 
@@ -135,7 +135,7 @@ Nesta etapa, a ferramenta itera sobre a lista de extensões e executa uma série
 
 Nesta etapa, os comentários obtidos na etapa de revisão são publicados no merge request.
 
-- Buscar comentários existentes: Os comentários já existentes são buscados, filtrando pelo usuário especificado como parâmetro. Esse usuário deve ser exclusivo para os comentários das ferramentas. Outros comentários são identificados como comentários a serem resolvidos.
+- Buscar comentários existentes: Os comentários já existentes são buscados, filtrando pelo usuário especificado. Esse usuário deve ser exclusivo para os comentários da ferramenta.
 - Verificar comentários já existentes: É verificado quais comentários já estão presentes no merge request e não precisam ser adicionados novamente. Mesmo que um comentário já esteja resolvido, ele é considerado como existente.
 - Verificar comentários a serem resolvidos: São verificados quais comentários estão presentes no merge request, mas não foram retornados na etapa de revisão. Esses comentários foram corrigidos e não são mais relevantes. Portanto, devem ser resolvidos.
 - Adicionar novos comentários: São adicionados os novos comentários obtidos na etapa de revisão.
