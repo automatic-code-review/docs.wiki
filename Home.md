@@ -56,19 +56,18 @@ Como podemos usar inteligência artificial para automatizar e melhorar o process
 - Plataforma de hospedagem de código
   - GitLab
   - GitHub
-    - Implementação pendente
 
 ### Python (>= 3.9)
 
 - Linguagem usada no desenvolvimento da ferramenta
-  - Vale ressaltar que as extensões podem ser desenvolvidas em outras linguagens.
+  - Vale pontuar que as extensões podem ser desenvolvidas em outras linguagens.
 
 ### Parâmetros
 
 - GIT_TYPE
   - Plataforma de hospedagem de código
-    - GIT_LAB ou GIT_HUB
-      - Atualmente, o GitHub não possui implementação.
+    - GIT_LAB
+    - GIT_HUB
 - GIT_URL
   - Host do serviço de hospedagem de código
 - GIT_USER
