@@ -4,7 +4,7 @@ Execute um code-review de forma automática, criando regras personalizadas confo
 
 Ou seja, ao abrir um merge request, uma série de verificações serão executadas sobre o merge request, adicionando de forma automática comentários ao merge request, diminuindo assim o tempo gasto com code review em itens básicos, permitindo assim focar mais em verificações voltada a regra de negócio que o merge request está implementando.
 
-# Como implementar
+# Comece a usar
 
 WIP
 
