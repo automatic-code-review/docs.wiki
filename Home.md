@@ -81,10 +81,9 @@ Como podemos usar inteligência artificial para automatizar e melhorar o process
 
 # Author
 
-O projeto foi criado por Kielson Zinn da Silva e atualmente é mantido por ele.
-
-No entanto, temos o objetivo de transformar o projeto em um projeto de código aberto, permitindo que a comunidade contribua para sua manutenção e evolução.<br>
-Acreditamos que ao abrir o projeto para a participação da comunidade, poderemos aproveitar a diversidade de talentos e perspectivas, garantindo um progresso contínuo e tornando-o mais robusto e versátil. Encorajamos os membros da comunidade a se envolverem, colaborarem e compartilharem suas ideias para o aprimoramento deste projeto. Juntos, podemos construir algo incrível!
+A ferramenta foi pensada e desenvolvida por mim, me chamo Kielson Zinn da Silva, e sou desenvolvedor de soluções<br>
+A ideia é que a ferramenta seja open source, e a comunidade ajude a desenvolver, dando manutencao mas principalmente criando novas extensões<br><br>
+<a href="https://www.linkedin.com/in/kielsonzinn/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32" href="https://www.linkedin.com/in/kielsonzinn/"></a>
 
 # Funcionamento
 
