@@ -8,7 +8,7 @@ Ou seja, ao abrir um merge request, uma série de verificações serão executad
 
 WIP
 
-# Sobre
+# Para que serve
 
 A ferramenta **Automatic Code Review** tem como objetivo realizar a revisão automática de merge requests. Ao abrir um merge, um conjunto de validações serão executadas, automatizando assim o processo de code review.
 
@@ -84,6 +84,28 @@ Como podemos usar inteligência artificial para automatizar e melhorar o process
 A ferramenta foi pensada e desenvolvida por mim, me chamo Kielson Zinn da Silva, e sou desenvolvedor de soluções<br>
 A ideia é que a ferramenta seja open source, e a comunidade ajude a desenvolver, dando manutencao mas principalmente criando novas extensões<br><br>
 <a href="https://www.linkedin.com/in/kielsonzinn/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32" href="https://www.linkedin.com/in/kielsonzinn/"></a>
+
+# Como a ferramenta surgiu
+
+Vou citar alguns pontos que me fizeram iniciar o desenvolvimento da ferramenta
+
+Trabalho com desenvolvimento de software desde 2016, tive muito contato com o processo de code review, tanto como desenvolvedor como tech lead
+
+Já estive no lugar do desenvolvedor que entrega um código e acaba deixando passar alguns detalhes, até porque revisar o proprio código que você passou horas e horas desenvolvendo torna difícil enxergar alguns detalhes
+
+Também já estive no lugar de quem revisa o código, e por inúmeras vezes acaba encontrando o mesmo detalhe em merges e mais merges, detalhes que de pouco em pouco vão impactando no tempo de entrega das demandas
+
+Vamos imaginar que se eu abro um merge request, horas depois algum comentário é adicionado, dificilmente eu vou ver na hora, então o merge ficará pendente, e quando a correção for feita, provavelmente o review tambem nao vai ser logo na sequência, fora que mesmo que o review seja feito na sequência, terá o custo de rodar novamente as pipelines
+
+Basicamente o que estou querendo dizer e<br>
+O quanto mais cedo identificarmos um problema, mais cedo ele será resolvido
+
+Desde sempre ajudei no processo de code review, tanto como desenvolvedor como tech lead, é muito visível que o code review e um processo muito importante do desenvolvimento de software
+
+Quanto maior o projeto ficar, quanto maior o time ficar, mais difícil e demorado vai ser efetuar o code review, no início trabalhei com uma equipe de cinco desenvolvedores, o tempo gasto em code review era muito baixo, e o code review era muito efetivo, em outro momento trabalhei com um time que chegou a vinte desenvolvedores, ou seja o fluxo de merge é muito maior, detalhe importante que não estou querendo dizer que o code review tenha que ser feito de forma mais flexível, deixando detalhes de lado, mas sim que precisamos de alguma forma automatizar o que pode ser automatizável
+
+Sendo sincero?<br>
+Gosto do desafio de automatizar as coisas, o que sempre falo e, se você precisou fazer a mesma coisa duas vezes, pense em como automatizar esse processo
 
 # Funcionamento
 
