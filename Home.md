@@ -148,10 +148,11 @@ Por fim, caso haja pelo menos um comentário não resolvido relacionado a ferram
 
 ### acr-regex
 
-A extensão acr-regex realiza a verificação de expressões regulares configuráveis em cada arquivo e no título do merge.
+A extensão acr-regex realiza a verificação de expressões regulares configuráveis em cada arquivo e tambem no título do merge.
 
 **Exemplo:**<br>
-Suponha que, em arquivos .cpp e .h, seja necessário encontrar todos os comentários "//TODO" sem uma descrição subsequente. Nesses casos, um comentário será adicionado ao merge com a mensagem "Explicar do que se trata o TODO". Além disso, para garantir um padrão consistente, todo merge deve conter o número da atividade no formato #TIPO-XXX no título. Se um merge for aberto sem esse número, um comentário será adicionado automaticamente ao merge.
+Suponha que, em arquivos .cpp e .h, seja necessário encontrar todos os comentários "//TODO" que nao possuem uma descricao. Nesses casos, um comentário será adicionado ao merge com a mensagem "Explicar do que se trata o TODO".<br>
+Ja na parte do merge, vamos imaginar que para garantir um boa rastreabilidade das demandas, todo merge deve conter o número da atividade no formato #PRO-XXX no título, se um merge for aberto sem esse número, um comentário será adicionado automaticamente ao merge.
 
 ### acr-logs-qt
 
@@ -179,7 +180,7 @@ A análise do código pode variar dependendo da linguagem e das configurações 
 A extensão acr-ia utiliza técnicas de inteligência artificial, mais especificamente processamento de texto, para identificar trechos de código que precisam de ajustes.
 
 **Exemplo:**<br>
-Supnha que em C++, sempre que um ponteiro é criado em um método e removido no próprio método, não é necessário usar um ponteiro. Através do treinamento com exemplos de códigos corretos e incorretos, o algoritmo identificará se um novo código segue esse padrão e não deve fazer uso de ponteiros. Caso seja identificada a necessidade de ajuste, um comentário será adicionado ao merge, indicando a melhor prática a ser seguida.
+Suponha que em C++, sempre que um ponteiro é criado em um método e removido no próprio método, não é necessário usar um ponteiro. Através do treinamento com exemplos de códigos corretos e incorretos, o algoritmo identificará se um novo código segue esse padrão e não deve fazer uso de ponteiros. Caso seja identificada a necessidade de ajuste, um comentário será adicionado ao merge, indicando a melhor prática a ser seguida.
 
 ### acr-filename (implementação pendente)
 
