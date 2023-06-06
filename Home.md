@@ -210,11 +210,98 @@ A extensão `acr-trello` verifica se determinadas condições no merge request s
 **Exemplo:**<br>
 Vamos imaginar que exista um board com uma lista chamada "IN HOMOLOGATION" e todas as branches em homologação estejam associadas a essa lista. Nesse cenário, quando uma alteração é entregue em uma branch em homologação, é obrigatório que o título do merge contenha o texto "[HOMOLOGACAO]". Caso um merge seja aberto em uma branch em homologação sem o texto "[HOMOLOGACAO]" no título, será adicionado um comentário ao merge, alertando sobre a necessidade de incluir essa informação obrigatória.
 
+# Configurando uma extensão
+
+Vamos precisar criar um workspace para a revisão do código
+
+Exemplo de estrutura de pastas
+```
+automatic-code-review-processor
+    resources
+        configs
+            extension-01
+                config.json
+        extensions
+            extension-01
+```
+
+Vamos criar um exemplo usando o acr-regex e acr-branch, a estrutura de pasta ficaria dessa forma
+```
+automatic-code-review-processor
+    resources
+        configs
+            acr-regex
+                config.json
+            acr-branch
+                config.json
+        extensions
+            acr-regex
+            acr-branch
+```
+
+Agora vamos para a prática, imaginando que estamos em um ambiente Linux
+```shell
+mkdir -p workspace
+cd workspace
+
+git clone https://github.com/automatic-code-review/automatic-code-review-processor.git
+cd automatic-code-review-processor
+
+mkdir -p resources/configs/acr-regex
+touch resources/configs/acr-regex/config.json
+mkdir -p resources/extensions/acr-regex
+git clone https://github.com/automatic-code-review/acr-regex.git resources/extensions/acr-regex
+
+mkdir -p resources/configs/acr-branch
+touch resources/configs/acr-branch/config.json
+mkdir -p resources/extensions/acr-branch
+git clone https://github.com/automatic-code-review/acr-branch.git resources/extensions/acr-branch
+```
+
+Em seguida apenas precisamos configurar os arquivos config.json conforme a necessidade
+
+Arquivo resources/configs/acr-regex/config.json
+```json
+{
+  "data": [
+    {
+      "type": "MERGE_FILE_CONTENT",
+      "message": "Adicione uma descrição ao TODO",
+      "inverted": false,
+      "regexFile": [
+        "*.cpp|*.h"
+      ],
+      "regex": [
+        "\/\/TODO(?!.*\S)"
+      ]
+    },
+    {
+      "type": "MERGE_TITLE",
+      "message": "Adicione um prefixo ao merge, como feat, fix, refactor, etc...",
+      "regex": [
+        "feat.*|feat.*|refactor.*"
+      ]
+    }
+  ]
+}
+```
+
+Arquivo resources/configs/acr-branch/config.json
+```json
+{
+  "data": [
+    {
+      "message": "Branch target e branch source devem ser iguais"
+    }
+  ]
+}
+```
+
+Com isso temos um ambiente configurado com 2 extensões, a partir desse exemplo pode-se configurar outras extensões conforme a necessidade, cada extensão deve possuir no seu README.md um exemplo do arquivo config.json, facilitando dessa forma a configuração de uma nova extensão
+
 # Executando a revisao automatica
 
 - WIP
-
-# Configurando uma extensao
 
 - WIP
 
