@@ -301,9 +301,18 @@ Com isso temos um ambiente configurado com 2 extensões, a partir desse exemplo 
 
 # Executando a revisao automatica
 
-- WIP
+Para executar a revisão, precisamos executar o arquivo python passando os parâmetros necessários
 
-- WIP
+Lembre de ajustar os parâmetros de acordo com suas configs
+```
+python main.py \
+	--GIT_TYPE=GIT_LAB \
+	--GIT_URL=https://gitlab.com.br \
+	--GIT_USER=`USER` \
+	--GIT_TOKEN=`TOKEN` \
+	--GIT_PROJECT_ID=1 \
+	--GIT_MERGE_REQUEST_ID=2
+```
 
 # Criando uma extensão
 
