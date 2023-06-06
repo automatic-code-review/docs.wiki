@@ -6,7 +6,8 @@ Ou seja, ao abrir um merge request, uma série de verificações serão executad
 
 # Comece a usar
 
-WIP
+1. [Configurando uma extensão](https://github.com/automatic-code-review/docs/wiki#configurando-uma-extens%C3%A3o)
+2. [Executando a revisao automatica](https://github.com/automatic-code-review/docs/wiki#executando-a-revisao-automatica)
 
 # Para que serve
 
