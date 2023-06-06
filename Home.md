@@ -351,7 +351,7 @@ python main.py \
 
 - WIP
 
-# Contribuia
+# Contribua
 
 - WIP
 
@@ -378,11 +378,3 @@ python main.py \
 ### Issues
 
 - WIP
-
-# Guide start
-
-### Docker
-
-### Configurando extensoes
-
-### CI/CD
