@@ -409,10 +409,10 @@ A princípio podemos usar o template python para a partir dele chamar outros arq
 
 - WIP
 
-# Futuras implementacoes
+# Futuras implementações
 
-- WIP
+Se tratando de futuras implementações, existem vários itens mapeados, mas o foco principal é criar novas extensões genéricas, para automatizar ainda mais o processo de revisão de código
 
 ### Issues
 
-- WIP
+As issues da ferramenta estao sendo centralizadas no seguinte [projeto](https://github.com/automatic-code-review/automatic-code-review-processor/issues)
