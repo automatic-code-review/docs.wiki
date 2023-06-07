@@ -391,23 +391,23 @@ A princípio podemos usar o template python para a partir dele chamar outros arq
 
 # Contribua
 
-- WIP
+A ideia do projeto é ser open source, isso porque quanto mais a comunidade contribuir, mais opções de automações vamos ter disponíveis, tornando assim a ferramenta mais robusta
 
 ### Monetariamente
 
-- WIP
+Este ponto ainda está em construção, mas a ideia é que quem achar válido contribuir com o projeto monetariamente, incentivando assim a manutenção e melhoria da ferramenta
 
-### Sugestoes
+### Sugestões
 
-- WIP
+Envie suas sugestoes no seguinte [formulário](https://forms.gle/2bhZ19yJapnNZs3AA)
 
 ### Criando extensões
 
-- WIP
+Acredito que esta seja melhor forma de contribuir, crie extensões de forma open source, inclusive caso queiram que seja listado dentro da documentação oficial da ferramenta, envie no formulário de sugestões
 
-### Melhorando a ferramenta de revisao
+### Melhorando a ferramenta de revisão
 
-- WIP
+Fique a vontade para explorar o código fonte da ferramenta, caso encontre algum bug, contribua reportando, ou ainda se ver alguma forma de melhorar faça um fork, altere, e abra um pull request, toda ajuda é bem vinda
 
 # Futuras implementações
 
