@@ -317,27 +317,65 @@ python main.py \
 
 # Criando uma extensão
 
-- WIP
+A princípio de forma "nativa" a ferramenta só suporta extensões em python, porém a partir de uma extensão python pode-se interagir com outras linguagens e assim por diante, conforme veremos mais abaixo. Conforme a necessidade podemos incrementar as formas "nativas" de criar uma extensão
 
 ### Extensão python
 
-- WIP
+Existe um template para extensao python, que pode ser usada como base, voce pode encontrar esse template no seguinte [link](https://github.com/automatic-code-review/acr-extension-template-python)
 
-#### Template python
+Dentro desse template, temos os seguintes arquivos
+```
+src
+    review.py
+.gitignore
+README.md
+app.py
+requirements.txt
+```
 
-- WIP
+Vamos entender para que serve cada arquivo
+
+- .gitignore
+    - Mapeia quais arquivos devem ser ignorado no versionamento de código
+- README.md
+    - Documentação referente à extensão, sendo muito importante mapear um exemplo do arquivo config.json
+- requirements.txt
+	- Dependências python necessárias para funcionamento da extensão
+- src/review.py
+	- Aqui é onde a regra em si deve ser criada, o arquivo possui um código de exemplo, que pode ser usado como base para implementar a nova extensão, a partir desse ponto depende da sua necessidade e do que pretende criar
+- app.py
+    - Arquivo padrão que lê o arquivo config.json, que possui as configs da própria extensão, com mais algumas configs runtime, as quais são
+        - path_output
+            - Caminho do arquivo onde deve ser gravado a lista de comentários retornadas pela extensão
+        - path_target
+            - Caminho do projeto clonado que se refere ao target do merge request
+        - path_source
+            - Caminho do projeto clonado que se refere ao source do merge request
+        - merge
+            - Objeto json que possui os dados referente ao merge
+                ```json
+                {
+                    "title": "feat: Implementa nova funcionalidade",
+                    "branch": {
+                        "target": "master",
+                        "source": "develop",
+                    },
+                    "project_id": 1,
+                    "merge_request_id": 2,
+                }
+                ```
 
 ### Extensão executavel
 
-- WIP
+A princípio podemos usar o template python para a partir dele chamar um executável, imagine que no src/review.py posso simplesmente usar as libs que o python fornece para chamar um executável, que por sua vez deve de alguma forma gerar os comentarios, seja em arquivo ou o que for, a partir disso a extensão python deve retornar a lista de comentários
 
-### Extensão sheel script
+### Extensão shell script
 
-- WIP
+A princípio podemos usar o template python para a partir dele chamar um arquivo shell script, imagine que no src/review.py posso simplesmente usar as libs que o python fornece para chamar um shell script, que por sua vez deve de alguma forma gerar os comentarios, seja em arquivo ou o que for, a partir disso a extensão python deve retornar a lista de comentários
 
 ### Extensão em outra linguagem
 
-- WIP
+A princípio podemos usar o template python para a partir dele chamar outros arquivos ou executáveis, escrito na linguagem que desejarmos, imagine que no src/review.py posso simplesmente usar as libs que o python fornece para chamar um script, ou executar um código java, e assim por diante, que por sua vez deve de alguma forma gerar os comentarios, seja em arquivo ou o que for, a partir disso a extensão python deve retornar a lista de comentários
 
 # Executando com docker
 
