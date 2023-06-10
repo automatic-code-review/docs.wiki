@@ -1,0 +1,4 @@
+A ferramenta foi pensada e desenvolvida por mim, me chamo Kielson Zinn da Silva, e sou desenvolvedor de soluções<br>
+A ideia é que a ferramenta seja open source, e a comunidade ajude a desenvolver, dando manutencao mas principalmente criando novas extensões<br><br>
+<a href="https://www.linkedin.com/in/kielsonzinn"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32" href="https://www.linkedin.com/in/kielsonzinn/"></a>
+<a href="https://medium.com/devniverse"><img src="https://cdn1.iconfinder.com/data/icons/social-media-circle-7/512/Circled_Medium_svg5-512.png" width="32" height="32" href="https://www.linkedin.com/in/kielsonzinn/"></a>
