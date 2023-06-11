@@ -177,40 +177,12 @@ A extensão acr-cpp-cppcheck realiza a verificação de problemas de código nos
 **Exemplo:**<br>
 Se o cppcheck identificar que em determinado ponto do codigo pode-se utilizar o std::find_if, ou qualquer method relacionado a lib Algorithms, um comentário será adicionado ao merge, destacando essa questão específica apontada pela análise.
 
-### acr-ia (implementação pendente)
-
-A extensão acr-ia utiliza técnicas de inteligência artificial, mais especificamente processamento de texto, para identificar trechos de código que precisam de ajustes.
-
-**Exemplo:**<br>
-Suponha que em C++, sempre que um ponteiro é criado em um método e removido no próprio método, não é necessário usar um ponteiro. Através do treinamento com exemplos de códigos corretos e incorretos, o algoritmo identificará se um novo código segue esse padrão e não deve fazer uso de ponteiros. Caso seja identificada a necessidade de ajuste, um comentário será adicionado ao merge, indicando a melhor prática a ser seguida.
-
-### acr-filename (implementação pendente)
-
-A extensão `acr-filename` realiza a verificação do padrão de nomenclatura dos arquivos, utilizando expressões regulares.
-
-**Exemplo:**<br>
-Suponha que seja necessário que todas as classes .cpp criadas dentro dos diretórios de teste tenham obrigatoriamente o sufixo "test" no final do nome do arquivo, como por exemplo "myclasstest.cpp". Se um arquivo for entregue sem esse sufixo, um comentário será adicionado ao merge, alertando sobre a violação do padrão de nomenclatura.
-
-### acr-uncrustify (implementação pendente)
-
-A extensão `acr-uncrustify` verifica se a formatação do código em cada arquivo está correta, utilizando a ferramenta Uncrustify.
-
-**Exemplo:**<br>
-Com base em um arquivo de configuração específico para formatação, caso um arquivo seja alterado após a execução da formatação, será adicionado um comentário ao merge, indicando que a formatação esta incorreta.
-
 ### acr-cpp-include
 
 A extensão `acr-cpp-include` verifica se os includes em cada arquivo são necessários, exclusivamente para a linguagem C++.
 
 **Exemplo:**<br>
 Suponha que em uma classe tenha sido adicionado o include <memory>, porém esse include não é utilizado na classe. Nesse caso, o include é considerado desnecessário. Será adicionado um comentário ao merge, informando sobre o include que pode ser removido por não ser utilizado no código.
-
-### acr-trello (implementação pendente)
-
-A extensão `acr-trello` verifica se determinadas condições no merge request são atendidas, utilizando o board da ferramenta Trello.
-
-**Exemplo:**<br>
-Vamos imaginar que exista um board com uma lista chamada "IN HOMOLOGATION" e todas as branches em homologação estejam associadas a essa lista. Nesse cenário, quando uma alteração é entregue em uma branch em homologação, é obrigatório que o título do merge contenha o texto "[HOMOLOGACAO]". Caso um merge seja aberto em uma branch em homologação sem o texto "[HOMOLOGACAO]" no título, será adicionado um comentário ao merge, alertando sobre a necessidade de incluir essa informação obrigatória.
 
 # Configurando uma extensão
 
