@@ -197,9 +197,9 @@ A extensão `acr-uncrustify` verifica se a formatação do código em cada arqui
 **Exemplo:**<br>
 Com base em um arquivo de configuração específico para formatação, caso um arquivo seja alterado após a execução da formatação, será adicionado um comentário ao merge, indicando que a formatação esta incorreta.
 
-### acr-cpp-include (implementação pendente)
+### acr-cppinclude (implementação pendente)
 
-A extensão `acr-cpp-include` verifica se os includes em cada arquivo são necessários, exclusivamente para a linguagem C++.
+A extensão `acr-cppinclude` verifica se os includes em cada arquivo são necessários, exclusivamente para a linguagem C++.
 
 **Exemplo:**<br>
 Suponha que em uma classe tenha sido adicionado o include <memory>, porém esse include não é utilizado na classe. Nesse caso, o include é considerado desnecessário. Será adicionado um comentário ao merge, informando sobre o include que pode ser removido por não ser utilizado no código.
