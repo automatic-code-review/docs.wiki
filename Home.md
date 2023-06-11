@@ -358,9 +358,9 @@ A princípio podemos usar o template python para a partir dele chamar outros arq
 
 - WIP
 
-# Licenca
+# Licença
 
-- WIP
+- [Leia sobre em](https://github.com/automatic-code-review/docs/blob/main/LICENSE.md)
 
 # Contribua
 
