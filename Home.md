@@ -386,6 +386,10 @@ Fique a vontade para explorar o código fonte da ferramenta, caso encontre algum
 
 Se tratando de futuras implementações, existem vários itens mapeados, mas o foco principal é criar novas extensões genéricas, para automatizar ainda mais o processo de revisão de código
 
+Algo a se pontuar é que existem várias melhorias a serem feitas e estudadas, principalmente na forma de escrever novas extensões, e como passar e pegar dados para as extensões
+
+Outro ponto que ainda será revisada e a licença do software em si
+
 ### Issues
 
 As issues da ferramenta estao sendo centralizadas no seguinte [projeto](https://github.com/automatic-code-review/automatic-code-review-processor/issues)
