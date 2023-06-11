@@ -169,6 +169,13 @@ A extensão acr-sonar realiza a verificação de problemas de código nos arquiv
 **Exemplo:**<br>
 A análise do código pode variar dependendo da linguagem e das configurações definidas no servidor SonarQube. Por exemplo, se o SonarQube identificar que um método está muito complexo, um comentário será adicionado ao merge, destacando essa questão específica apontada pela análise.
 
+### acr-cppcheck
+
+A extensão acr-cppcheck realiza a verificação de problemas de código nos arquivos, utilizando a ferramenta cppcheck.
+
+**Exemplo:**<br>
+Se o cppcheck identificar que em determinado ponto do codigo pode-se utilizar o std::find_if, ou qualquer method relacionado a lib Algorithms, um comentário será adicionado ao merge, destacando essa questão específica apontada pela análise.
+
 ### acr-ia (implementação pendente)
 
 A extensão acr-ia utiliza técnicas de inteligência artificial, mais especificamente processamento de texto, para identificar trechos de código que precisam de ajustes.
