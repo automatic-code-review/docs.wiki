@@ -8,7 +8,7 @@ Ou seja, ao abrir um merge request, uma série de verificações serão executad
 
 1. [Configurando uma extensão](https://github.com/automatic-code-review/docs/wiki#configurando-uma-extens%C3%A3o)
 2. [Executando a revisao automatica](https://github.com/automatic-code-review/docs/wiki#executando-a-revisao-automatica)
-3. [Veja mais sobre o codigo fonte](https://github.com/automatic-code-review)
+3. [Extensões Oficiais](https://github.com/automatic-code-review/docs/wiki#extens%C3%B5es-oficiais)
 
 # Para que serve
 
@@ -138,6 +138,8 @@ Nesta etapa, os comentários obtidos na etapa de revisão são publicados no mer
 ### Retorno
 
 Por fim, caso haja pelo menos um comentário não resolvido relacionado a ferramentas, a execução é considerada como falha. Isso permite que a pipeline do merge request seja tratada como falha, interrompendo a execução dos demais passos da pipeline, conforme desejado.
+
+[Veja mais sobre o codigo fonte](https://github.com/automatic-code-review)
 
 # Extensões Oficiais
 
