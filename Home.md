@@ -126,6 +126,36 @@ Nesta etapa, a ferramenta itera sobre a lista de extensões e executa uma série
 - Executar a extensão: A extensão é executada conforme o seu desenvolvimento específico, gerando um arquivo `output.json` com uma lista de comentários.
 - Carregar o arquivo `output.json`: O arquivo `output.json` é carregado e os comentários são adicionados a uma lista de comentários.
 
+O arquivo config.json gerado nesse passo possui os seguintes dados inseridos em tempo de runtime, alem dos dados do config.json referente a extensão em si
+```json
+{
+    "path_target": "...",
+    "path_source": "...",
+    "path_output": "...",
+    "merge": {
+        "title": "...",
+        "changes": [
+            {
+                "diff": "...",
+                "new_path": "...",
+                "old_path": "...",
+                "a_mode": "...",
+                "b_mode": "...",
+                "new_file": false,
+                "renamed_file": false,
+                "deleted_file": false
+            }
+        ],
+        "branch": {
+            "target": "...",
+            "source": "..."
+        },
+        "project_id": "...",
+        "merge_request_id": "..."
+    }
+}
+```
+
 ### Publish
 
 Nesta etapa, os comentários obtidos na etapa de revisão são publicados no merge request.
