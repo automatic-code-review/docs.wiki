@@ -166,6 +166,7 @@ Nesta etapa, a ferramenta itera sobre a lista de extensões e executa uma série
     "path_source": "...",
     "path_output": "...",
     "merge": {
+        "git_type": "...",
         "title": "...",
         "changes": [
             {
