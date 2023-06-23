@@ -125,8 +125,41 @@ Nesta etapa, a ferramenta itera sobre a lista de extensões e executa uma série
 - Gerar nova configuração: É gerado um novo arquivo `config.json`, combinando as configurações previamente definidas com as configurações em tempo de execução, como o caminho dos projetos source e target, o caminho onde o arquivo `output.json` será gerado e os dados do merge request.
 - Executar a extensão: A extensão é executada conforme o seu desenvolvimento específico, gerando um arquivo `output.json` com uma lista de comentários.
 - Carregar o arquivo `output.json`: O arquivo `output.json` é carregado e os comentários são adicionados a uma lista de comentários.
-
-O arquivo config.json gerado nesse passo possui os seguintes dados inseridos em tempo de runtime, alem dos dados do config.json referente a extensão em si
+- Referente aos comentarios, devem seguir o seguinte formato<br>
+  - id
+    - campo obrigatório
+    - deve ser unico na lista de comentarios
+  - comment
+    - campo obrigatório
+    - formato markdown
+  - position
+    - nao obrigatório
+    - se refere ao arquivo e linha relacionado ao comentario
+      - language
+        - nao obrigatório
+        - linguagem do code snipset
+      - path
+        - obrigatório
+        - caminho do arquivo
+      - startInLine
+        - obrigatório
+        - linha inicial
+      - endInLine
+        - obrigatório
+        - linha final
+```json
+{
+    "id": "...",
+    "comment": "...",
+    "position": {
+        "language": "..",
+        "path": "...",
+        "startInLine": 0,
+        "endInLine": 0
+    }
+}
+```
+- O arquivo config.json gerado nesse passo possui os seguintes dados inseridos em tempo de runtime, alem dos dados do config.json referente a extensão em si
 ```json
 {
     "path_target": "...",
