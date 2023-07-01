@@ -80,6 +80,8 @@ Como podemos usar inteligência artificial para automatizar e melhorar o process
   - ID do projeto
 - GIT_MERGE_REQUEST_ID
   - ID do merge request
+- STAGE
+  - Stage da executacao
 
 # Como a ferramenta surgiu
 
@@ -350,6 +352,12 @@ Arquivo resources/configs/acr-branch/config.json
 
 Com isso temos um ambiente configurado com 2 extensões, a partir desse exemplo pode-se configurar outras extensões conforme a necessidade, cada extensão deve possuir no seu README.md um exemplo do arquivo config.json, facilitando dessa forma a configuração de uma nova extensão
 
+## Stage
+
+Cada extensao pode ter um stage, basicamente no config.json de cada extensao, pode ser adicionado a propriedade stage, com base nisso ao executar a extensao passando qual stage esta executando, so ira executar as extensoes que estao relacionadas a aquele stage. Caso a extensao nao tenha um stage atributo, sera considerado como o stage "default", e para rodar essa extensao deve executar a revisao passando o stage como "default"
+
+Basicamente isso possibilida executar um grupo de extensoes em codigo static, na sequencia compilar o projeto e executar um grupo de extensoes em codigo dynamic, e assim por diante, os stage static e dynamic sao apenas exemplos, os stage podem ser definido de acordo com sua necessidade
+
 # Executando a revisao automatica
 
 Para executar a revisão, precisamos executar o arquivo python passando os parâmetros necessários
@@ -363,6 +371,7 @@ python main.py \
 	--GIT_TOKEN=`TOKEN` \
 	--GIT_PROJECT_ID=1 \
 	--GIT_MERGE_REQUEST_ID=2
+        --STAGE=default
 ```
 
 # Criando uma extensão
