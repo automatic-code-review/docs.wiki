@@ -209,7 +209,8 @@ Por fim, caso haja pelo menos um comentário não resolvido relacionado a ferram
 
 ### acr-regex
 
-A extensão acr-regex realiza a verificação de expressões regulares configuráveis em cada arquivo e tambem no título do merge.
+A extensão acr-regex realiza a verificação de expressões regulares configuráveis em cada arquivo e tambem no título do merge.<br>
+[Link para a extensão](https://github.com/automatic-code-review/acr-regex/tree/main)
 
 **Exemplo:**<br>
 Suponha que, em arquivos .cpp e .h, seja necessário encontrar todos os comentários "//TODO" que nao possuem uma descricao. Nesses casos, um comentário será adicionado ao merge com a mensagem "Explicar do que se trata o TODO".<br>
@@ -217,39 +218,45 @@ Ja na parte do merge, vamos imaginar que para garantir um boa rastreabilidade da
 
 ### acr-assigned
 
-A extensão acr-assigned verifica se o merge request possui um assigned
+A extensão acr-assigned verifica se o merge request possui um assigned<br>
+[Link para a extensão](https://github.com/automatic-code-review/acr-assigned/tree/main)
 
 ### acr-logs-qt
 
-A extensão acr-logs-qt verifica se os logs em cada arquivo estão em conformidade com o padrão configurável. Essa verificação é específica para logs que utilizam o framework Qt.
+A extensão acr-logs-qt verifica se os logs em cada arquivo estão em conformidade com o padrão configurável. Essa verificação é específica para logs que utilizam o framework Qt.<br>
+[Link para a extensão](https://github.com/automatic-code-review/acr-logs-qt/tree/main)
 
 **Exemplo:**<br>
 Suponha que exista um padrão definido no projeto em que todos os logs devem conter o nome da classe entre colchetes no início da linha do log, como por exemplo: "qInfo() << "[MyClass] Processando...";". Caso algum log não esteja nesse padrão, um comentário será adicionado ao merge, informando sobre o log que está fora do padrão estabelecido.
 
 ### acr-branch
 
-A extensão acr-branch verifica se as branches source e target são equivalentes.
+A extensão acr-branch verifica se as branches source e target são equivalentes.<br>
+[Link para a extensão](https://github.com/automatic-code-review/acr-branch/tree/main)
 
 **Exemplo:**<br>
 Suponha que seja um requisito que a branch source e a branch target tenham o mesmo nome, especialmente ao trabalhar com forks por usuários, em que o merge request é direcionado ao fork principal. Caso as branches não tenham o mesmo nome, será gerado um comentário indicando a necessidade de ajustar a branch target para que sejam equivalentes.
 
 ### acr-sonar
 
-A extensão acr-sonar realiza a verificação de problemas de código nos arquivos, utilizando a ferramenta SonarQube.
+A extensão acr-sonar realiza a verificação de problemas de código nos arquivos, utilizando a ferramenta SonarQube.<br>
+[Link para a extensão](https://github.com/automatic-code-review/acr-sonar/tree/main)
 
 **Exemplo:**<br>
 A análise do código pode variar dependendo da linguagem e das configurações definidas no servidor SonarQube. Por exemplo, se o SonarQube identificar que um método está muito complexo, um comentário será adicionado ao merge, destacando essa questão específica apontada pela análise.
 
 ### acr-cpp-cppcheck
 
-A extensão acr-cpp-cppcheck realiza a verificação de problemas de código nos arquivos, utilizando a ferramenta cppcheck.
+A extensão acr-cpp-cppcheck realiza a verificação de problemas de código nos arquivos, utilizando a ferramenta cppcheck.<br>
+[Link para a extensão](https://github.com/automatic-code-review/acr-cpp-cppcheck/tree/main)
 
 **Exemplo:**<br>
 Se o cppcheck identificar que em determinado ponto do codigo pode-se utilizar o std::find_if, ou qualquer method relacionado a lib Algorithms, um comentário será adicionado ao merge, destacando essa questão específica apontada pela análise.
 
 ### acr-cpp-include
 
-A extensão `acr-cpp-include` verifica se os includes em cada arquivo são necessários, exclusivamente para a linguagem C++.
+A extensão `acr-cpp-include` verifica se os includes em cada arquivo são necessários, exclusivamente para a linguagem C++.<br>
+[Link para a extensão](https://github.com/automatic-code-review/acr-cpp-include/tree/main)
 
 **Exemplo:**<br>
 Suponha que em uma classe tenha sido adicionado o include <memory>, porém esse include não é utilizado na classe. Nesse caso, o include é considerado desnecessário. Será adicionado um comentário ao merge, informando sobre o include que pode ser removido por não ser utilizado no código.
