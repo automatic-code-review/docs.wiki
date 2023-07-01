@@ -81,7 +81,7 @@ Como podemos usar inteligência artificial para automatizar e melhorar o process
 - GIT_MERGE_REQUEST_ID
   - ID do merge request
 - STAGE
-  - Stage da executacao
+  - Stage da executacao, caso nao informado possui o valor default como "default"
 
 # Como a ferramenta surgiu
 
@@ -356,7 +356,7 @@ Com isso temos um ambiente configurado com 2 extensões, a partir desse exemplo 
 
 Cada extensao pode ter um stage, basicamente no config.json de cada extensao, pode ser adicionado a propriedade stage, com base nisso ao executar a extensao passando qual stage esta executando, so ira executar as extensoes que estao relacionadas a aquele stage. Caso a extensao nao tenha um stage atributo, sera considerado como o stage "default", e para rodar essa extensao deve executar a revisao passando o stage como "default"
 
-Basicamente isso possibilida executar um grupo de extensoes em codigo static, na sequencia compilar o projeto e executar um grupo de extensoes em codigo dynamic, e assim por diante, os stage static e dynamic sao apenas exemplos, os stage podem ser definido de acordo com sua necessidade
+Basicamente isso possibilita executar um grupo de extensoes em codigo static, na sequencia compilar o projeto e executar um grupo de extensoes em codigo dynamic, e assim por diante, os stage static e dynamic sao apenas exemplos, os stage podem ser definido de acordo com sua necessidade
 
 # Executando a revisao automatica
 
