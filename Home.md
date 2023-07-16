@@ -480,6 +480,12 @@ No final da execução chama os webhook enviando os dados do merge e comentário
 }
 ```
 
+# automatic-code-review-report
+
+Projeto que serve como webhook recebendo os dados dos comentários adicionados, permitindo revisar os comentários e também disponibilizar um banco de dados para gerar gráficos, como por exemplo usando o grafana
+
+Para ver mais sobre [acesse o projeto](https://github.com/automatic-code-review/automatic-code-review-report/blob/main/README.md)
+
 # Executando com docker
 
 - WIP
