@@ -438,9 +438,8 @@ A princípio podemos usar o template python para a partir dele chamar outros arq
 
 # Webhook
 
-Pode-se configurar webhook para notificar o processo de verificação
-
-No arquivo config.json direto na pasta resources
+Pode-se configurar webhook para notificar o processo de verificação<br>
+Para configurar, no arquivo config.json direto na pasta resources adicionar a propriedade webhooks
 ```json
 {
   "webhooks": [
