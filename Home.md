@@ -436,6 +436,51 @@ A princípio podemos usar o template python para a partir dele chamar um arquivo
 
 A princípio podemos usar o template python para a partir dele chamar outros arquivos ou executáveis, escrito na linguagem que desejarmos, imagine que no src/review.py posso simplesmente usar as libs que o python fornece para chamar um script, ou executar um código java, e assim por diante, que por sua vez deve de alguma forma gerar os comentarios, seja em arquivo ou o que for, a partir disso a extensão python deve retornar a lista de comentários
 
+# Webhook
+
+Pode-se configurar webhook para notificar o processo de verificação
+
+No arquivo config.json direto na pasta resources
+```json
+{
+  "webhooks": [
+    {
+      "name": "acr-report",
+      "host": "http://127.0.0.1:5013/comment",
+      "events": [
+        "ADD_COMMENT"
+      ]
+    }
+  ]
+}
+```
+
+## Evento
+
+### ADD_COMMENT
+
+No final da execução chama os webhook enviando os dados do merge e comentários adicionados naquela execução
+
+```json
+{
+    "merge": {
+        "idMerge": 1,
+        "idProject": 1,
+        "idGroup": 1,
+        "dsAuthorUsername": "username",
+        "dhMerge": "2023-07-16 10:33:00"
+    },
+    "comments": [
+        {
+            "idComment": 1,
+            "lkComment": "",
+            "dsType": "acr-regex",
+            "txComment": ""
+        }
+    ]
+}
+```
+
 # Executando com docker
 
 - WIP
