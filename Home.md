@@ -358,6 +358,21 @@ Cada extensao pode ter um stage, basicamente no config.json de cada extensao, po
 
 Basicamente isso possibilita executar um grupo de extensoes em codigo static, na sequencia compilar o projeto e executar um grupo de extensoes em codigo dynamic, e assim por diante, os stage static e dynamic sao apenas exemplos, os stage podem ser definido de acordo com sua necessidade
 
+## Created by
+
+Cada extensão pode customizar para quais autores a extensão será executada, para isso é preciso configurar no arquivo config.json o atributo createdBy com uma lista de usuarios que terão seus códigos revisados pela extensão em questão, permitindo assim colocar uma extensão rodar para um grupo seleto de usuários
+
+Exemplo de arquivo config.json
+```json
+{
+    "createdBy": [
+        "kielsonzinn",
+        "example"
+    ],
+    ...
+}
+```
+
 # Executando a revisao automatica
 
 Para executar a revisão, precisamos executar o arquivo python passando os parâmetros necessários
