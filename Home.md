@@ -82,6 +82,9 @@ Como podemos usar inteligência artificial para automatizar e melhorar o process
   - ID do merge request
 - STAGE
   - Stage da executacao, caso nao informado possui o valor default como "default"
+- SOURCE_PATH
+  - Caminho para um projeto ja clonado, dessa forma para o código source não sera feito um clone em tempo de execução, apenas ira apontar para o path ja existente, posibilitando assim rodar o review sobre um código pre processado, como por exemplo um código c++ compilado
+  - Caso a propriedade não seja informada, ira efetuar o clone normalmente do projeto source
 
 # Como a ferramenta surgiu
 
