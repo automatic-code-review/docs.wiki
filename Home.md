@@ -221,6 +221,11 @@ A extensão acr-regex realiza a verificação de expressões regulares configur�
 Suponha que, em arquivos .cpp e .h, seja necessário encontrar todos os comentários "//TODO" que nao possuem uma descricao. Nesses casos, um comentário será adicionado ao merge com a mensagem "Explicar do que se trata o TODO".<br>
 Ja na parte do merge, vamos imaginar que para garantir um boa rastreabilidade das demandas, todo merge deve conter o número da atividade no formato #PRO-XXX no título, se um merge for aberto sem esse número, um comentário será adicionado automaticamente ao merge.
 
+### acr-dont-edit
+
+A extensão acr-dont-edit verifica se um arquivo no merge request não permite alteração, em casos que apos aceitar o merge não se pode alterar o conteudo do arquivo, salvo excessões, como por exemplos migrations de banco<br>
+[Link para a extensão](https://github.com/automatic-code-review/acr-dont-edit)
+
 ### acr-assigned
 
 A extensão acr-assigned verifica se o merge request possui um assigned<br>
