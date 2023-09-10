@@ -98,7 +98,7 @@ Também já estive no lugar de quem revisa o código, e por inúmeras vezes acab
 
 Vamos imaginar que se eu abro um merge request, horas depois algum comentário é adicionado, dificilmente eu vou ver na hora, então o merge ficará pendente, e quando a correção for feita, provavelmente o review tambem nao vai ser logo na sequência, fora que mesmo que o review seja feito na sequência, terá o custo de rodar novamente as pipelines
 
-Basicamente o que estou querendo dizer e<br>
+Basicamente o que estou querendo dizer é<br>
 O quanto mais cedo identificarmos um problema, mais cedo ele será resolvido
 
 Desde sempre ajudei no processo de code review, tanto como desenvolvedor como tech lead, é muito visível que o code review e um processo muito importante do desenvolvimento de software
