@@ -208,7 +208,7 @@ Nesta etapa, os comentários obtidos na etapa de revisão são publicados no mer
 
 Por fim, caso haja pelo menos um comentário não resolvido relacionado a ferramentas, a execução é considerada como falha. Isso permite que a pipeline do merge request seja tratada como falha, interrompendo a execução dos demais passos da pipeline, conforme desejado.
 
-[Veja mais sobre o codigo fonte](https://github.com/automatic-code-review)
+[Veja mais sobre o codigo fonte](https://github.com/automatic-code-review/automatic-code-review-processor)
 
 # Extensões Oficiais
 
