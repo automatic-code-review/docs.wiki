@@ -263,7 +263,7 @@ A extensão acr-cpp-cppcheck realiza a verificação de problemas de código nos
 **Exemplo:**<br>
 Se o cppcheck identificar que em determinado ponto do codigo pode-se utilizar o std::find_if, ou qualquer method relacionado a lib Algorithms, um comentário será adicionado ao merge, destacando essa questão específica apontada pela análise.
 
-### acr-cpp-include
+### acr-cpp-include (WIP)
 
 A extensão `acr-cpp-include` verifica se os includes em cada arquivo são necessários, exclusivamente para a linguagem C++.<br>
 [Link para a extensão](https://github.com/automatic-code-review/acr-cpp-include/tree/main)
