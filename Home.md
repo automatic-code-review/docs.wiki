@@ -223,7 +223,7 @@ Ja na parte do merge, vamos imaginar que para garantir um boa rastreabilidade da
 
 ### acr-dont-edit
 
-A extensão acr-dont-edit verifica se um arquivo no merge request não permite alteração, em casos que apos aceitar o merge não se pode alterar o conteudo do arquivo, salvo excessões, como por exemplos migrations de banco<br>
+A extensão acr-dont-edit verifica se um arquivo no merge request não permite alteração, em casos que apos aceitar o merge não se pode alterar o conteudo do arquivo, como por exemplos migrations de banco<br>
 [Link para a extensão](https://github.com/automatic-code-review/acr-dont-edit)
 
 ### acr-assigned
