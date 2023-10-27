@@ -239,6 +239,14 @@ A extensão acr-logs-qt verifica se os logs em cada arquivo estão em conformida
 **Exemplo:**<br>
 Suponha que exista um padrão definido no projeto em que todos os logs devem conter o nome da classe entre colchetes no início da linha do log, como por exemplo: "qInfo() << "[MyClass] Processando...";". Caso algum log não esteja nesse padrão, um comentário será adicionado ao merge, informando sobre o log que está fora do padrão estabelecido.
 
+### acr-cpp-member
+
+A extensão acr-cpp-member verifica se os atributos de um header (c++) respeitam as regras configuradas. As regras disponiveis estão documentadas no README.md da propria extensao.<br>
+[Link para a extensão](https://github.com/automatic-code-review/acr-cpp-member/tree/main)
+
+**Exemplo:**<br>
+Os atributos do tipo private, devem possuir o prefixo `_`.
+
 ### acr-branch
 
 A extensão acr-branch verifica se as branches source e target são equivalentes.<br>
