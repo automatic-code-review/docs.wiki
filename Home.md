@@ -239,6 +239,14 @@ A extensão acr-logs-qt verifica se os logs em cada arquivo estão em conformida
 **Exemplo:**<br>
 Suponha que exista um padrão definido no projeto em que todos os logs devem conter o nome da classe entre colchetes no início da linha do log, como por exemplo: "qInfo() << "[MyClass] Processando...";". Caso algum log não esteja nesse padrão, um comentário será adicionado ao merge, informando sobre o log que está fora do padrão estabelecido.
 
+### acr-cpp-unused-using
+
+A extensão acr-cpp-unused-using verifica se os using declarados no arquivo, estão realmente sendo utilizados.<br>
+[Link para a extensão](https://github.com/automatic-code-review/acr-cpp-unused-using)
+
+**Exemplo:**<br>
+O using X nao esta sendo utilizado no arquivo Y.
+
 ### acr-cpp-member
 
 A extensão acr-cpp-member verifica se os atributos de um header (c++) respeitam as regras configuradas. As regras disponiveis estão documentadas no README.md da propria extensao.<br>
