@@ -152,6 +152,10 @@ Nesta etapa, a ferramenta itera sobre a lista de extensões e executa uma série
       - endInLine
         - obrigatório
         - linha final
+      - snipset
+        - nao obrigatório
+        - se deve adicionar o respectivo codigo ao comentario
+        - possui default True
 ```json
 {
     "id": "...",
@@ -160,7 +164,8 @@ Nesta etapa, a ferramenta itera sobre a lista de extensões e executa uma série
         "language": "..",
         "path": "...",
         "startInLine": 0,
-        "endInLine": 0
+        "endInLine": 0,
+        "snipset": True
     }
 }
 ```
