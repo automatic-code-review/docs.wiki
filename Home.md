@@ -582,3 +582,40 @@ A ferramenta foi pensada e desenvolvida por mim, me chamo Kielson Zinn da Silva,
 A ideia é que a ferramenta seja open source, e a comunidade ajude a desenvolver, dando manutencao mas principalmente criando novas extensões<br><br>
 <a href="https://www.linkedin.com/in/kielsonzinn"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32" href="https://www.linkedin.com/in/kielsonzinn/"></a>
 <a href="https://medium.com/devniverse"><img src="https://cdn1.iconfinder.com/data/icons/social-media-circle-7/512/Circled_Medium_svg5-512.png" width="32" height="32" href="https://www.linkedin.com/in/kielsonzinn/"></a>
+
+# Contribuidores
+
+<a href="https://github.com/kielsonzinn"><img src="https://avatars.githubusercontent.com/u/23380065?v=4" width="32" height="32"></a>
+<a href="https://github.com/angelohank"><img src="https://avatars.githubusercontent.com/u/86358241?v=4" width="32" height="32"></a>
+<a href="https://github.com/vagnergrossklaus"><img src="https://avatars.githubusercontent.com/u/13426846?v=4" width="32" height="32"></a>
+<a href="https://github.com/eduardoc7"><img src="https://avatars.githubusercontent.com/u/53461410?v=4" width="32" height="32"></a>
+
+___
+
+Kielson Zinn da Silva
+
+<a href="https://github.com/kielsonzinn"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/kielsonzinn"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+<a href="https://medium.com/devniverse"><img src="https://cdn1.iconfinder.com/data/icons/social-media-circle-7/512/Circled_Medium_svg5-512.png" width="32" height="32"></a>
+
+___
+
+Angelo Hank
+
+<a href="https://github.com/angelohank"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/angelohank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+<a href="https://medium.com/devniverse"><img src="https://cdn1.iconfinder.com/data/icons/social-media-circle-7/512/Circled_Medium_svg5-512.png" width="32" height="32"></a>
+
+___
+
+Vagner Gross Klaus
+
+<a href="https://github.com/vagnergrossklaus"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/vagner-gross-klaus-7974b847"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+
+___
+
+Eduardo Cordeiro
+
+<a href="https://github.com/eduardoc7"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/eduardo-cordeiro-ba5278195/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
