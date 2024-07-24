@@ -589,6 +589,7 @@ A ideia é que a ferramenta seja open source, e a comunidade ajude a desenvolver
 <a href="https://github.com/angelohank"><img src="https://avatars.githubusercontent.com/u/86358241?v=4" width="32" height="32"></a>
 <a href="https://github.com/vagnergrossklaus"><img src="https://avatars.githubusercontent.com/u/13426846?v=4" width="32" height="32"></a>
 <a href="https://github.com/eduardoc7"><img src="https://avatars.githubusercontent.com/u/53461410?v=4" width="32" height="32"></a>
+<a href="https://github.com/andreruizrt"><img src="https://avatars.githubusercontent.com/u/36556771?v=4" width="32" height="32"></a>
 
 ___
 
@@ -619,3 +620,9 @@ Eduardo Cordeiro
 
 <a href="https://github.com/eduardoc7"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
 <a href="https://www.linkedin.com/in/eduardo-cordeiro-ba5278195/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+___
+
+André Almeida
+
+<a href="https://github.com/andreruizrt"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/andrelucasruizalmeida//"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
