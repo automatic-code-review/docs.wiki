@@ -592,6 +592,7 @@ A ideia é que a ferramenta seja open source, e a comunidade ajude a desenvolver
 <a href="https://github.com/andreruizrt"><img src="https://avatars.githubusercontent.com/u/36556771?v=4" width="32" height="32"></a>
 <a href="https://github.com/kellerkichel"><img src="https://avatars.githubusercontent.com/u/4204423?v=4" width="32" height="32"></a>
 <a href="https://github.com/gabrielznegri"><img src="https://avatars.githubusercontent.com/u/58896093?v=4" width="32" height="32"></a>
+<a href="https://github.com/gbcosta96"><img src="https://avatars.githubusercontent.com/u/80179131?v=4" width="32" height="32"></a>
 
 ___
 
@@ -640,3 +641,9 @@ Gabriel (Zaro) Negri
 
 <a href="https://github.com/gabrielznegri"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
 <a href="https://www.linkedin.com/in/gabrielznegri/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+___
+
+Gabriel Bertaluci
+
+<a href="https://github.com/gbcosta96"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/gabriel-bertaluci-da-costa/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
