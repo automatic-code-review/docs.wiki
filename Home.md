@@ -583,6 +583,79 @@ A ideia é que a ferramenta seja open source, e a comunidade ajude a desenvolver
 <a href="https://www.linkedin.com/in/kielsonzinn"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32" href="https://www.linkedin.com/in/kielsonzinn/"></a>
 <a href="https://medium.com/devniverse"><img src="https://cdn1.iconfinder.com/data/icons/social-media-circle-7/512/Circled_Medium_svg5-512.png" width="32" height="32" href="https://www.linkedin.com/in/kielsonzinn/"></a>
 
+# Documentações pendentes (TODO/WIP/DRAFT)
+
+- documentar novas funcionalidades do processor
+	- adicionar apenas comentarios em codigo novo
+	- novos argumentos
+		```
+		--SOURCE_PATH
+		--EXTRA_ARGS
+		--CLONE_PATH_TARGET
+		```
+	- apenas algumas pessoas poder resolver um comentario
+	- ordenação de extensões
+	- abortar ao encontrar 1 comentario na extensao x 
+	- limitar a nivel de extensao de quem valida o merge
+	- limitar a nivel de extensao de qual projeto valida o merge
+	- nova propriedade path_source_v2
+	- suporte a extensao em java
+	- suporte a extensao em python
+	- novos atributos no json do webhook
+	- novos atributos no json do merge enviado para cada extensao
+	- method autofix em alguma extensões
+		- como usar dentro do qtcreator ou via sh
+		- arquivo corrente
+		- todos os arquivos no gitstatus
+- proximas extensoes
+	- acr-unused-include
+	- acr-code-coverage
+- proximos autofix
+	- using nao usado
+- documentar extensoe
+	- acr-filename-mapped
+	- acr-commits-behind
+	- acr-assigned
+	- acr-cpp-include-order
+	- acr-cpp-include
+	- acr-cpp-cppcheck
+	- acr-regex
+	- acr-cpp-param-name
+	- acr-cpp-include-quote-or-bracket
+	- acr-java-parser
+	- acr-sonar
+	- acr-cpp-ban-define
+	- acr-cpp-static-class
+	- acr-branch
+	- acr-cpp-using-namespace
+	- acr-cpp-using-namespace
+	- acr-cpp-inheritance
+	- acr-json
+	- acr-regex-within-string
+	- acr-todo-pattern
+	- acr-uncrustify
+	- acr-cpp-move-implementation-to-source
+	- acr-qml-format
+	- acr-cpp-mapped-enum
+	- acr-cpp-member-order
+	- acr-cpp-member
+	- acr-cmake-format
+	- acr-cpp-method-required-prefix
+	- acr-cpp-uninitialized-attribute
+	- acr-cpp-unused-using
+	- acr-clang-tidy
+	- acr-cpp-header-precompilacao
+	- acr-dont-edit
+	- acr-logs-qt
+- documentar sobre o commons
+- documentar sobre o dashboard
+- documentar sobre o report
+- documentar ideia de listar comentarios dentro da ide
+	- filtrar por arquivos no status
+	- filtrar por arquivo aberto
+	- filtrar por projeto, etc
+- documentar como rodar o processor local
+
 # Contribuidores
 
 <a href="https://github.com/kielsonzinn"><img src="https://avatars.githubusercontent.com/u/23380065?v=4" width="32" height="32"></a>
