@@ -580,7 +580,7 @@ As issues da ferramenta estao sendo centralizadas no seguinte [projeto](https://
 
 A ferramenta foi pensada e desenvolvida por mim, me chamo Kielson Zinn da Silva, e sou desenvolvedor de soluções<br>
 A ideia é que a ferramenta seja open source, e a comunidade ajude a desenvolver, dando manutencao mas principalmente criando novas extensões<br><br>
-<a href="https://www.linkedin.com/in/kielsonzinn"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32" href="https://www.linkedin.com/in/kielsonzinn/"></a>
+<a href="https://www.linkedin.com/in/kielsonzinn"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" width="32" height="32" href="https://www.linkedin.com/in/kielsonzinn/"></a>
 <a href="https://medium.com/devniverse"><img src="https://cdn1.iconfinder.com/data/icons/social-media-circle-7/512/Circled_Medium_svg5-512.png" width="32" height="32" href="https://www.linkedin.com/in/kielsonzinn/"></a>
 
 # Documentações pendentes (TODO/WIP/DRAFT)
@@ -666,7 +666,7 @@ ___
 Kielson Zinn da Silva
 
 <a href="https://github.com/kielsonzinn"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
-<a href="https://www.linkedin.com/in/kielsonzinn"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/kielsonzinn"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" width="32" height="32"></a>
 <a href="https://medium.com/devniverse"><img src="https://cdn1.iconfinder.com/data/icons/social-media-circle-7/512/Circled_Medium_svg5-512.png" width="32" height="32"></a>
 
 ___
@@ -674,7 +674,7 @@ ___
 Angelo Hank
 
 <a href="https://github.com/angelohank"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
-<a href="https://www.linkedin.com/in/angelohank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/angelohank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" width="32" height="32"></a>
 <a href="https://medium.com/devniverse"><img src="https://cdn1.iconfinder.com/data/icons/social-media-circle-7/512/Circled_Medium_svg5-512.png" width="32" height="32"></a>
 
 ___
@@ -682,63 +682,63 @@ ___
 Vagner Gross Klaus
 
 <a href="https://github.com/vagnergrossklaus"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
-<a href="https://www.linkedin.com/in/vagner-gross-klaus-7974b847"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/vagner-gross-klaus-7974b847"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" width="32" height="32"></a>
 
 ___
 
 Eduardo Cordeiro
 
 <a href="https://github.com/eduardoc7"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
-<a href="https://www.linkedin.com/in/eduardo-cordeiro-ba5278195/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/eduardo-cordeiro-ba5278195/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" width="32" height="32"></a>
 ___
 
 André Almeida
 
 <a href="https://github.com/andreruizrt"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
-<a href="https://www.linkedin.com/in/andrelucasruizalmeida//"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/andrelucasruizalmeida//"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" width="32" height="32"></a>
 ___
 
 Keller Renato Kichel
 
 <a href="https://github.com/kellerkichel"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
-<a href="https://www.linkedin.com/in/kellerkichel"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/kellerkichel"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" width="32" height="32"></a>
 ___
 
 Gabriel (Zaro) Negri
 
 <a href="https://github.com/gabrielznegri"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
-<a href="https://www.linkedin.com/in/gabrielznegri/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/gabrielznegri/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" width="32" height="32"></a>
 ___
 
 Gabriel Bertaluci
 
 <a href="https://github.com/gbcosta96"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
-<a href="https://www.linkedin.com/in/gabriel-bertaluci-da-costa/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/gabriel-bertaluci-da-costa/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" width="32" height="32"></a>
 
 ___
 
 Leandro Henrique Bellanzon
 
 <a href="https://github.com/leandrobellanzon"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
-<a href="https://www.linkedin.com/in/leandro-henrique-bellanzon-38a1616b/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/leandro-henrique-bellanzon-38a1616b/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" width="32" height="32"></a>
 
 ___
 
 Luiz Antonio Nicolau Anghinoni
 
 <a href="https://github.com/luizantoniona"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
-<a href="https://www.linkedin.com/in/luiz-antonio-nicolau-anghinoni/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/luiz-antonio-nicolau-anghinoni/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" width="32" height="32"></a>
 
 ___
 
 Laura Silvestrin
 
 <a href="https://github.com/LauraSilvestrin"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
-<a href="https://www.linkedin.com/in/laura-silvestrin"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/laura-silvestrin"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" width="32" height="32"></a>
 
 ___
 
 Luiz Henrique Scolari Farikoski
 
 <a href="https://github.com/luizh3"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
-<a href="https://www.linkedin.com/in/luiz-henrique-scolari-farikoski-95a2761b7/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/luiz-henrique-scolari-farikoski-95a2761b7/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" width="32" height="32"></a>
