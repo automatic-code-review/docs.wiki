@@ -659,6 +659,7 @@ A ideia é que a ferramenta seja open source, e a comunidade ajude a desenvolver
 <a href="https://github.com/leandrobellanzon"><img src="https://avatars.githubusercontent.com/u/89460779?v=4" width="32" height="32"></a>
 <a href="https://github.com/luizantoniona"><img src="https://avatars.githubusercontent.com/u/48837652?v=4" width="32" height="32"></a>
 <a href="https://github.com/LauraSilvestrin"><img src="https://avatars.githubusercontent.com/u/112631043?v=4" width="32" height="32"></a>
+<a href="https://github.com/luizh3"><img src="https://avatars.githubusercontent.com/u/59775027?v=4" width="32" height="32"></a>
 
 ___
 
@@ -735,4 +736,9 @@ Laura Silvestrin
 <a href="https://github.com/LauraSilvestrin"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
 <a href="https://www.linkedin.com/in/laura-silvestrin"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
 
+___
 
+Luiz Henrique Scolari Farikoski
+
+<a href="https://github.com/luizh3"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="32" height="32"></a>
+<a href="https://www.linkedin.com/in/luiz-henrique-scolari-farikoski-95a2761b7/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/640px-LinkedIn_logo_initials.png" width="32" height="32"></a>
